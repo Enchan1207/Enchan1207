@@ -76,7 +76,8 @@ GitHub Gist にスニペットやらちょっとした記事やらを投稿し�
 
 ## Contributions
 
-ほんのちょっとだけOSSにも貢献しています。
+I contributed to some OSSes little bit.
 
+ - cloudflare/workers-sdk [#9454](https://github.com/cloudflare/workers-sdk/pull/9454)
  - honojs/website [#622](https://github.com/honojs/website/pull/622)
  - mattdonnelly/Swifter [#306](https://github.com/mattdonnelly/Swifter/pull/306)
