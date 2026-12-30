@@ -1,16 +1,30 @@
 # Hi there! I'm Enchan.
 
-I'm amateur Swift lover, web engineer.  
+web engineer, amateur Swift lover, embedded system developer.
  
 [![Qiita](https://img.shields.io/badge/Qiita-@Enchan-55C500?logo=Qiita)](https://qiita.com/Enchan)
 [![Hatena blog](https://img.shields.io/badge/Hatenablog-enchan1207-00A4DE?logo=Hatena%20Bookmark)](https://enchan1207.hatenablog.com/)
 [![Zenn](https://img.shields.io/static/v1?label=Zenn&message=Enchan1207&color=3ea8ff&logo=zenn)](https://zenn.dev/enchan1207)
 
-[![userstat](https://github-readme-stats.vercel.app/api?username=Enchan1207&show_icons=true&count_private=true&theme=gotham)](https://github.com/anuraghazra/github-readme-stats)  
-
 What's "enchan"?  It is short for *enchant-code*. It is a desire to **enchant** people with my code.
 
 ## My recent projects
+
+### [mgba_mcp](https://github.com/Enchan1207/mgba_mcp)
+
+[![version](https://img.shields.io/github/v/release/Enchan1207/mgba_mcp)](https://github.com/Enchan1207/mgba_mcp/releases)
+
+AIエージェントにGBAエミュレータ [mGBA](https://mgba.io) を操作させるためのMCPサーバ。
+
+mGBAをサーバとして動かし、Unixドメインソケットを経由してMCPサーバと接続しています。エージェントに対しては、画面の取得やボタンの操作、フレームの進行などのツールを提供します。
+
+### [VIEW-router](https://github.com/Enchan1207/view-router)
+
+[![version](https://img.shields.io/github/v/release/Enchan1207/view-router)](https://github.com/Enchan1207/view-router/releases)
+
+クレジットカード **VIEWカード** の[ご利用通知サービス](https://www.jreast.co.jp/card/function/usage_notice/?_gl=1*1uqmh9a*_gcl_au*ODA5Mjc3MjU2LjE3OTg0MjY2MzE.)で飛んでくるメールをCloudflare Email Routingで受け、Workerで処理したのちiOSのプッシュ通知として配信するWebシステム。
+
+Cloudflareのコンポーネントを幅広く活用した例です。
 
 ### [swi_eeprom](https://github.com/Enchan1207/swi_eeprom)
 
